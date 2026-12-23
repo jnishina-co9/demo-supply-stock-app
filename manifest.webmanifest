@@ -1,0 +1,19 @@
+{
+  "name": "SupplyStock（デモ版） | 備品・在庫スキャン管理",
+  "short_name": "SupplyStock Demo",
+  "description": "小規模店舗・オフィス向けの備品・消耗品在庫スキャン管理アプリ（ポートフォリオ用デモ版）。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icon-SupplyStock.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
